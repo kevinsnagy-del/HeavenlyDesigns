@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.0
+- The improved lock-on no longer jumps to another enemy in the middle of a finisher.
+- After a floor change the fog finds the floor again at once.
+- Needs Mod Drive 9000 1.6.0.
+- **Sharper textures, for real this time:** the quality pack's texture filtering never reached the game. It is now the **Texture filtering** setting (Graphics page; sharp by default, or the game's own; used from the next start): characters, weapons and their detail maps are filtered at angles, and detail maps no longer show a hard line where their detail level changes. Texture sizes stay what each Textures step gives.
+- **New Graphics page** (Heavenly Designs, then Graphics): renderer (DirectX 9 / 11, next start), texture filtering (next start), render resolution (90-50 % for weak PCs), anisotropic filtering, MSAA (DirectX 11), temporal anti-aliasing, shadow edge quality, depth of field, draw distance, light shafts, heat haze, glass and effects after the blur, lens flares. Each starts at the game's own setting and changes at once.
+- **Fog:** lens flares (the daily reward box's glow, street lamps ...) switch off while the fog is on and come back when it is off. In fog they showed a square around them. The Lens flares row can also keep them on or off.
+- **New: Field of view and Camera distance** (Gameplay page). Widen or narrow the view (the game's 80 degrees, -10 to +30) and move the camera closer or further away (70 to 150 %). Aiming, cutscenes and menus keep the game's camera.
+- **New: Shoulder swap** (Gameplay page, on). While aiming, press A (LT + A) to aim over the other shoulder; the side is kept. The game had the code for it but switched it off. Reloading (hold A, then press LT) is not affected, and the swap press never opens a chest.
+- **New option: Off-screen attack warning** (Gameplay page, off by default). An enemy attacking you from outside the screen makes that edge of the screen glow red, brighter as the blow lands.
+- **Frame-rate cap:** if you changed the game's VSYNC option while a cap was set, switching the cap back to "game default" now keeps your VSYNC choice (it used to bring back the old one until the next restart).
+
 ## 1.4.1
 - **Co-op:** a teammate's perfect-dodge, counter and groggy-move flash shows on their body on your screen.
 
