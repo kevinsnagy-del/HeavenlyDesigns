@@ -7,10 +7,19 @@ A visuals, performance and combat plug-in for **LET IT DIE**, built on [Mod Driv
 ### Quality pack
 Applied to your game's settings files by the installer (the originals are backed up):
 - texture pool 1024 MB;
-- anisotropic filtering on characters and weapons;
 - 2048 shadows;
 - a high-precision lighting buffer (no banding in dark scenes).
 - the in-game graphics steps go further: High shadows 2048 instead of 1120, Low anti-aliasing = the best FXAA, High = MLAA;
+
+### Graphics
+A page of its own (Heavenly Designs, then Graphics). Every row starts at the game's own setting and changes at once, without a restart, except the renderer:
+- **Renderer:** DirectX 9 or DirectX 11, used from the next start (experimental: if the game does not start, pick DirectX 9 again in the Mod Drive 9000 app).
+- **Texture filtering:** sharp (characters, weapons and their detail maps filtered at angles, no hard line where a detail map changes detail level) or the game's own; used from the next start. Each Textures step keeps its own texture sizes.
+- **Render resolution:** draw the 3D scene at 90 % down to 50 % for more frames on a weak PC; the HUD stays sharp.
+- **Anisotropic filtering**, **MSAA anti-aliasing** (DirectX 11 only), **temporal anti-aliasing**, **shadow edge quality**, **depth of field**, **draw distance**, **light shafts**, **heat haze**, **glass and effects drawn after the blur**.
+- **Lens flares:** off while the fog is on (they show a square in fog), always on, or always off.
+
+The game's own graphics menu still owns anti-aliasing type, ambient occlusion, bloom, shadows, textures, motion blur and vsync.
 
 ### Performance
 - **Frame-rate cap:** game default, 90, 120, 144, 165, 240 or unlimited. Menus keep their normal speed at any frame rate.
@@ -31,6 +40,12 @@ Applied to your game's settings files by the installer (the originals are backed
 - **Instant drops:** a kill drops its reward as the enemy dies, not two seconds later.
 - **Reward pickup:** dropped kill coins and SPIRIT fly to you instead of scattering.
 
+### Camera
+- **Field of view:** the game's 80 degrees, from 10 narrower to 30 wider.
+- **Camera distance:** 70 % to 150 % of the game's distance.
+- Aiming, cutscenes and menus keep the game's own camera.
+- **Shoulder swap:** while aiming, A (LT + A) moves the camera to the other shoulder; the side is remembered.
+
 ### Combat
 Each is its own switch:
 - **Improved targeting:** the lock-on camera follows the target, and a flick of the right stick (or a mouse swipe) moves the lock to the next enemy. A lock is dropped when the enemy stays behind a wall, and mushroom beasts are not picked.
@@ -38,6 +53,7 @@ Each is its own switch:
 - **Posture break:** press guard just before a hit to deflect it. Deflects and your own hits fill the enemy's posture bar, and a full bar opens the enemy for a finisher. Blocking without deflecting fills your own bar. Bare fists can guard and deflect too.
 - **Stealth finisher:** behind an unaware enemy, either attack button finishes it with that weapon (replaces the back drop).
 - **Deflect sound** and **Perfect dodge sound:** choose the sound each one plays.
+- **Off-screen attack warning** (off by default): an enemy attacking you from outside the screen makes that edge of the screen glow red.
 
 ### Atmosphere
 - **Darkness** and **fog**, each 0-100.
@@ -49,6 +65,12 @@ Each is its own switch:
 
 ### Measuring
 - Load times and the slowest server requests, recorded for anyone who wants to see where the time goes.
+
+## Getting more out of the graphics
+None of this is needed; it is what works well with LET IT DIE:
+- **Textures:** in the game's own graphics menu, **High** shows nearly all of the game's art (most of it is 2048 px); **Mid** halves most of it. **Ultra** adds only a few 4096 px world textures.
+- **Supersampling (sharper image, smoother edges):** NVIDIA DSR / DLDSR or AMD VSR in the graphics driver's control panel, then pick the larger resolution in the game. It costs a lot of GPU time.
+- **ReShade** (reshade.me) can add SMAA or sharpening on top (DirectX 9 or 11); it is its own program with its own licence and not tested with these mods.
 
 ## Install
 
