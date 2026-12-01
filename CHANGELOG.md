@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.1
+- Supports the LET IT DIE update of 1 December 2026 (game 5.0.7). Needs Mod Drive 9000 1.7.0.
+
 ## 1.5.0
 - The improved lock-on no longer jumps to another enemy in the middle of a finisher.
 - After a floor change the fog finds the floor again at once.
