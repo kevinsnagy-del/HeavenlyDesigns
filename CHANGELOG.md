@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.2
+- Needs Mod Drive 9000 1.7.1.
+- **The audio-device freeze fix works now.** Unplugging or switching an audio device could freeze the game; the fix shipped in 1.3.5 never actually switched on.
+- Naomi's fight stays bright and pink instead of turning the screen blood red.
+
 ## 1.5.1
 - Supports the LET IT DIE update of 1 December 2026 (game 5.0.7). Needs Mod Drive 9000 1.7.0.
 
