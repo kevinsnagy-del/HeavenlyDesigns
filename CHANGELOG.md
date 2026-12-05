@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.3
+- Works with Mod Drive 9000 1.7.1 or newer.
+- **Switching or unplugging an audio device no longer crashes the game** in the second way it could (the sound engine's error report).
+
 ## 1.5.2
 - Needs Mod Drive 9000 1.7.1.
 - **The audio-device freeze fix works now.** Unplugging or switching an audio device could freeze the game; the fix shipped in 1.3.5 never actually switched on.
