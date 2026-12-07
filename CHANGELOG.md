@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.4
+- Works with Mod Drive 9000 1.7.1 or newer.
+- The Renderer row can go back to the game's own choice (once switched, it was stuck on DX11 or DX9).
+
 ## 1.5.3
 - Works with Mod Drive 9000 1.7.1 or newer.
 - **Switching or unplugging an audio device no longer crashes the game** in the second way it could (the sound engine's error report).
