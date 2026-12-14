@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.5
+- Supports the LET IT DIE update of 14 December 2026 (game 5.0.8). Needs Mod Drive 9000 1.8.0.
+
 ## 1.5.4
 - Works with Mod Drive 9000 1.7.1 or newer.
 - The Renderer row can go back to the game's own choice (once switched, it was stuck on DX11 or DX9).
