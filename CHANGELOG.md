@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.7
+- Needs Mod Drive 9000 1.8.3.
+- Stealth finishers count as stealth attacks in the game's statistics.
+- **A perfect deflect can no longer kill you** when you are almost out of health.
+- **Counters leave the dead alone,** and bosses and the Forcemen are no longer put in the groggy state by mistake.
+- A teammate's shot passing by no longer counts as your perfect dodge.
+- **The random atmosphere is new on every floor.** From the second floor of an area on, darkness and tone stayed the last floor's.
+- The mods page closes when your fighter dies with it open.
+- Graphics settings changed at the title are no longer lost.
+- In a party, an enemy's posture bar goes away when the host's is empty.
+
 ## 1.5.6
 - Needs Mod Drive 9000 1.8.1.
 - Code clean-up, no new features.
