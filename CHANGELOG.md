@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.8
+- Needs Mod Drive 9000 1.8.5.
+- The posture bars go away with the game's own HUD: no longer over the pause menu, the full map, a cutscene or the death screen.
+
 ## 1.5.7
 - Needs Mod Drive 9000 1.8.3.
 - Stealth finishers count as stealth attacks in the game's statistics.
