@@ -74,9 +74,12 @@ None of this is needed; it is what works well with LET IT DIE:
 
 ## Install
 
-1. Install [Mod Drive 9000](https://github.com/kevinsnagy-del/ModDrive9000) first.
-2. Download `HeavenlyDesigns-<version>.zip` from [Releases](../../releases), close the game, and unzip it into the LET IT DIE folder.
-3. Open `ModDriveInstaller\ModDrive9000.exe` and choose **Apply mods to the game**.
+**You do not need to download anything from this page.** Heavenly Designs is in the mod list of the [Mod Drive 9000](https://github.com/kevinsnagy-del/ModDrive9000) app:
+
+1. Install [Mod Drive 9000](https://github.com/kevinsnagy-del/ModDrive9000) and close the game.
+2. In the app, under **Mods**, find **Get more mods**, tick **Heavenly Designs** and choose **Add selected**. It is downloaded, checked and added to the game for you.
+
+*By hand instead (only if the app cannot download it):* take `HeavenlyDesigns-<version>.zip` from [Releases](../../releases), unzip it into the LET IT DIE folder, then choose **Apply mods to the game** in the app.
 
 **Updates and removal:** in `ModDriveInstaller\ModDrive9000.exe`, under **Mods**. The settings files go back to the originals.
 
