@@ -33,7 +33,6 @@ The game's own graphics menu still owns anti-aliasing type, ambient occlusion, b
 - **Quick server replies:** menus that talk to the game's offline server open faster.
 
 ### Skips
-- **Skip ride cinematics:** the elevator and escalator rides (not the stepping in and out).
 - **Skip transition summaries:** the summary screen when you take an escalator continues by itself.
 
 ### Loot
