@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.9
+- Needs Mod Drive 9000 1.8.7.
+- **In a party, posture and stealth follow the host's settings,** so an enemy is groggy for everyone or for no one.
+- Cancelling attacks into a guard or dodge works without Posture break.
+- The darkness sliders no longer flash the picture. Lamps keep their flicker after a loading screen.
+- Your settings are safe when another program holds their file while the game starts.
+- The button layout no longer jumps back and forth when you play with the mouse.
+- Wisps no longer switch off other sounds of the game.
+- A lock-on ends when you step into an elevator.
+- Pictures, lights and fighters changed by Heavenly are only put back while they are still the same ones. This could damage the game's memory after a loading screen.
+- Stealth finishers work without making the enemy groggy first.
+
 ## 1.5.8
 - Needs Mod Drive 9000 1.8.5.
 - The posture bars go away with the game's own HUD: no longer over the pause menu, the full map, a cutscene or the death screen.
