@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.10
+- Needs Mod Drive 9000 1.8.8.
+- **Three preset slots:** save all your Heavenly settings and switch between them.
+- **Colour saturation**, from 0 % (black and white) to 200 %.
+- The fog wisps are gone.
+- Lock-on no longer picks an enemy a boss still keeps hidden.
+- A counter right after a stagger does the damage it should. Both bonuses were counted twice.
+- Fixed a crash at a change of floors.
+
 ## 1.5.9
 - Needs Mod Drive 9000 1.8.7.
 - **In a party, posture and stealth follow the host's settings,** so an enemy is groggy for everyone or for no one.
