@@ -56,11 +56,15 @@ Each is its own switch:
 
 ### Atmosphere
 - **Darkness** and **fog**, each 0-100.
-- **Fog colour** (grey, white, green, red, black), a **clear radius** around you, fog that **reacts to movement**, a **fog layer**, and **fog wisps** with a choice of wisp effect.
+- **Fog colour** (grey, white, green, red, black), a **clear radius** around you, fog that **reacts to movement**, and a **fog layer**.
 - **Flickering lights** and a **lantern** (a light around you).
 - **Film grain** (0-100), **light glow** (bloom, %), **ink outlines**, and a **colour tone** (neutral, cold, sickly, sepia, blood).
+- **Colour saturation**, 0-200 %: 0 % is black and white, 100 % is the game's own look, 200 % makes colours twice as strong.
 - **Randomized floor atmosphere:** each floor rolls one preset: Clear, Dusk, Morning Mist, Ground Fog, Toxic Haze, Blood Moon, Blackout, Silent Hill or The Abyss.
 - **Atmosphere events from other mods:** POSTMORTEM's depth gloom and floor events (blackouts, fog nights, blood moons) can dress the floor through Heavenly Designs.
+
+### Presets
+- **Three preset slots:** save all your Heavenly settings and switch between them.
 
 ### Measuring
 - Load times and the slowest server requests, recorded for anyone who wants to see where the time goes.
