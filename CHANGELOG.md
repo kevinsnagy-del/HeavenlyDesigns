@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.11
+- **Comic look:** the game drawn like a comic, in three styles: killer7, No More Heroes and Killer Is Dead. Choose one under Heavenly Designs > Comic look. Strength, black shadows, flat surfaces, colour and ink lines each have their own slider, and shadows on walls and floors can be switched off. Off by default. Needs DirectX 9, which is what the game normally uses.
+- **Your own colours for the Comic look:** pick one for walls and floors, things, characters, shadows or ink lines, or give a single surface its own colour in a text file.
+- **Killer7 camera:** a low, tilted camera that follows behind your fighter, fixed or with cuts between angles. It tips with the ground on slopes and stairs.
+- **Killer7 camera: first person aim** (a row of its own, off by default): while you aim, you see your hand and the weapon at the lower right of the picture. For the weapons the game lets you aim: Magnum, assault rifle, rocket launcher and bow. The sniper rifle keeps its own scope and the Red Napalm gun the game's own camera.
+- **Look: flat light** (on by default): walls, floors, things and characters are lit by the look alone, one clean tone for each side. Off: the light of the game's own lamps comes back, evened out.
+- **Look: line width** and **Look: brush lines** shape the look's ink lines; choosing a colour for them switches them on.
+- The Comic look was tried on one graphics card so far (RTX 3060 Laptop). If it looks wrong on yours, please send a report.
+- The Renderer and MSAA rows are gone. DirectX 11 never got as far as the title screen, so the game stays on DirectX 9.
+
 ## 1.5.10
 - Needs Mod Drive 9000 1.8.8.
 - **Three preset slots:** save all your Heavenly settings and switch between them.
