@@ -12,18 +12,16 @@ Applied to your game's settings files by the installer (the originals are backed
 - the in-game graphics steps go further: High shadows 2048 instead of 1120, Low anti-aliasing = the best FXAA, High = MLAA;
 
 ### Graphics
-A page of its own (Heavenly Designs, then Graphics). Every row starts at the game's own setting and changes at once, without a restart, except the renderer:
-- **Renderer:** DirectX 9 or DirectX 11, used from the next start (experimental: if the game does not start, pick DirectX 9 again in the Mod Drive 9000 app).
+A page of its own (Heavenly Designs, then Graphics). Every row starts at the game's own setting and changes at once, without a restart:
 - **Texture filtering:** sharp (characters, weapons and their detail maps filtered at angles, no hard line where a detail map changes detail level) or the game's own; used from the next start. Each Textures step keeps its own texture sizes.
 - **Render resolution:** draw the 3D scene at 90 % down to 50 % for more frames on a weak PC; the HUD stays sharp.
-- **Anisotropic filtering**, **MSAA anti-aliasing** (DirectX 11 only), **temporal anti-aliasing**, **shadow edge quality**, **depth of field**, **draw distance**, **light shafts**, **heat haze**, **glass and effects drawn after the blur**.
+- **Anisotropic filtering**, **temporal anti-aliasing**, **shadow edge quality**, **depth of field**, **draw distance**, **light shafts**, **heat haze**, **glass and effects drawn after the blur**.
 - **Lens flares:** off while the fog is on (they show a square in fog), always on, or always off.
 
 The game's own graphics menu still owns anti-aliasing type, ambient occlusion, bloom, shadows, textures, motion blur and vsync.
 
 ### Performance
 - **Frame-rate cap:** game default, 90, 120, 144, 165, 240 or unlimited. Menus keep their normal speed at any frame rate.
-- **Vulkan renderer (DXVK):** a choice in Mod Drive 9000 -> Settings -> Renderer (next to DirectX 9 and 11). It is downloaded from DXVK's own release when you pick it.
 
 ### Faster loading
 - A map load waits at most **5 s** for textures instead of 20 s.
@@ -54,6 +52,19 @@ Each is its own switch:
 - **Deflect sound** and **Perfect dodge sound:** choose the sound each one plays.
 - **Off-screen attack warning** (off by default): an enemy attacking you from outside the screen makes that edge of the screen glow red.
 
+### Comic look
+Off until you choose a style. It turns the game into flat, hard-edged comic pictures:
+- **Three styles:** killer7, No More Heroes and Killer Is Dead.
+- **Every wall, floor and thing in one clean colour,** with pictures, posters and screens left as they are.
+- **Flat light** (on by default): only the look's own light decides which side is bright and which is dark. Switch it off and the game's own lamps light the surfaces again.
+- **Your own colours** for walls and floors, things, characters, shadows and ink lines.
+- **Ink lines** with a width of their own and a brush style, **black shadows**, colour and strength, each with a slider.
+- It needs DirectX 9, which is what the game runs on, and a graphics card with some room to spare. So far it was tried on one card (RTX 3060 Laptop).
+
+### Killer7 camera
+- A low, tilted camera behind your fighter, fixed or with cuts between angles. It tips with the ground on slopes and stairs.
+- **First person aim:** while you aim, you see your fighter's hand and the weapon at the lower right of the picture. It works with the Magnum, assault rifle, rocket launcher and bow (the sniper rifle keeps its own scope), with or without the camera above.
+
 ### Atmosphere
 - **Darkness** and **fog**, each 0-100.
 - **Fog colour** (grey, white, green, red, black), a **clear radius** around you, fog that **reacts to movement**, and a **fog layer**.
@@ -73,7 +84,7 @@ Each is its own switch:
 None of this is needed; it is what works well with LET IT DIE:
 - **Textures:** in the game's own graphics menu, **High** shows nearly all of the game's art (most of it is 2048 px); **Mid** halves most of it. **Ultra** adds only a few 4096 px world textures.
 - **Supersampling (sharper image, smoother edges):** NVIDIA DSR / DLDSR or AMD VSR in the graphics driver's control panel, then pick the larger resolution in the game. It costs a lot of GPU time.
-- **ReShade** (reshade.me) can add SMAA or sharpening on top (DirectX 9 or 11); it is its own program with its own licence and not tested with these mods.
+- **ReShade** (reshade.me) can add SMAA or sharpening on top (choose DirectX 9 in its setup); it is its own program with its own licence and not tested with these mods.
 
 ## Install
 
