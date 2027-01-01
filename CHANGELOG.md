@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.6.0
+- Needs Mod Drive 9000 1.9.0.
+- **The Comic look is now the killer7 look,** and the only one: No More Heroes and Killer Is Dead are gone. If you had one of those on, you now see the killer7 look.
+- **People and enemies are part of it:** skin, hair and clothes each have one flat colour, with hard steps of light. Row "Look: characters" puts them back to the way the game draws them.
+- **Gear** has a clean colour for each of its parts, or random colours. Your decals, blood and dirt no longer smear them.
+- **Blood, fireworks, weapon trails and sparks** can be seen again. Most of them were missing.
+- **Shading across the screen,** as in killer7, beside floor to ceiling shading.
+- **Random colours on each floor** pick from 46 matching sets of wall, floor and ceiling.
+- **Your own colours** can be chosen for 27 kinds of surfaces, such as brick, metal or wood.
+- **Shadows are off by default** now. When on, they reach the whole body and lost the teeth at their edges.
+- **"Look: reset all its settings"** puts every row of the look back. Y resets a single colour row now.
+- Enemies no longer blink.
+
+**Killer7 camera**
+- **Angles as in killer7:** running, eye level, over the shoulder, close, looking up, wide, far, from above, and one where you run towards the camera. Or the place decides.
+- It stays behind your fighter in a calm way. In a fight it stays locked or you turn it, as you choose.
+- Choose how far away it stands and which side your fighter is on.
+- **First person aim:** your fighter's head and hat no longer get into the picture, the Magnum is always held the same way, and damage and experience numbers stand at the fighter, not in front of your eyes. New rows: walk while aiming, and how reloading is shown.
+
+**Fixed**
+- The game could crash when you reset the killer7 camera's row "turns along".
+
 ## 1.5.11
 - **Comic look:** the game drawn like a comic, in three styles: killer7, No More Heroes and Killer Is Dead. Choose one under Heavenly Designs > Comic look. Strength, black shadows, flat surfaces, colour and ink lines each have their own slider, and shadows on walls and floors can be switched off. Off by default. Needs DirectX 9, which is what the game normally uses.
 - **Your own colours for the Comic look:** pick one for walls and floors, things, characters, shadows or ink lines, or give a single surface its own colour in a text file.
