@@ -52,18 +52,25 @@ Each is its own switch:
 - **Deflect sound** and **Perfect dodge sound:** choose the sound each one plays.
 - **Off-screen attack warning** (off by default): an enemy attacking you from outside the screen makes that edge of the screen glow red.
 
-### Comic look
-Off until you choose a style. It turns the game into flat, hard-edged comic pictures:
-- **Three styles:** killer7, No More Heroes and Killer Is Dead.
+### killer7 look
+Off until you switch it on. It turns the game into flat, hard-edged comic pictures:
 - **Every wall, floor and thing in one clean colour,** with pictures, posters and screens left as they are.
+- **People and enemies** in flat colours for skin, hair and clothes, with hard steps of light. Or leave them as the game draws them.
+- **Gear** with one clean colour for each part, or random colours.
 - **Flat light** (on by default): only the look's own light decides which side is bright and which is dark. Switch it off and the game's own lamps light the surfaces again.
-- **Your own colours** for walls and floors, things, characters, shadows and ink lines.
-- **Ink lines** with a width of their own and a brush style, **black shadows**, colour and strength, each with a slider.
+- **Your own colours** for 27 kinds of surfaces, things, characters, shadows and ink lines.
+- **Random colours on each floor** (off by default): walls, floors and ceilings get one of 46 matching sets every time you reach a floor. In a party everybody who has it on sees the same one.
+- **Shading:** across the screen as in killer7, or from floor to ceiling.
+- **Effects** (on by default): blood, weapon trails, sparks and your heart, with or without drifting smoke and dust.
+- **Ink lines** with a width of their own and a brush style, **black shadows**, colour and strength, each with a slider. Shadows of people and things are off by default.
+- **Reset:** one row puts the whole look back to how it came.
 - It needs DirectX 9, which is what the game runs on, and a graphics card with some room to spare. So far it was tried on one card (RTX 3060 Laptop).
 
 ### Killer7 camera
-- A low, tilted camera behind your fighter, fixed or with cuts between angles. It tips with the ground on slopes and stairs.
-- **First person aim:** while you aim, you see your fighter's hand and the weapon at the lower right of the picture. It works with the Magnum, assault rifle, rocket launcher and bow (the sniper rifle keeps its own scope), with or without the camera above.
+- A low, tilted camera behind your fighter. It turns to where your fighter looks and tips with the ground on slopes and stairs.
+- **Angles as in killer7:** running, eye level, over the shoulder, close, looking up, wide, far, from above, or running towards the camera. Or the place decides and the picture cuts between them.
+- Choose how far away it stands, which side your fighter is on, and whether it stays locked in a fight.
+- **First person aim:** while you aim, you see your fighter's hand and the weapon at the lower right of the picture. It works with the Magnum, assault rifle, rocket launcher and bow (the sniper rifle keeps its own scope), with or without the camera above. You stand still while aiming, or walk, as you choose.
 
 ### Atmosphere
 - **Darkness** and **fog**, each 0-100.
